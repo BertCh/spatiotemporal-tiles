@@ -58,7 +58,7 @@ arrow = { version = "59", default-features = false, features = [
   "chrono-tz",
   "ipc",
 ] }
-parquet = { version = "59", default-features = false, features = [
+parquet = { version = "60", default-features = false, features = [
   "arrow",
   "flate2",
   "flate2-rust_backened",
